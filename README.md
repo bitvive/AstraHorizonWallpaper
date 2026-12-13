@@ -1,10 +1,12 @@
-# Astra Horizon
+# Astra Horizon — 4K & Ultrawide Live Wallpaper
 
-![Astra Horizon in ultrawide](preview.jpg)
+Astra Horizon is a free animated space wallpaper for macOS and Windows. A blue-white star hangs above a curved horizon of 28,000 drifting lights. Choose a 4K, ultrawide or 16-inch MacBook Pro video for your display.
 
-A blue-white star above a curved horizon of 28,000 drifting lights. Each edition is rendered separately for its screen shape. All three are silent 40-second loops at 30 fps, with no text or mouse tracking.
+![A blue-white star above a curved field of blue and gold stars in the ultrawide edition of Astra Horizon](preview.jpg)
 
-[All releases](https://github.com/bitvive/AstraHorizonWallpaper/releases)
+## Download the live wallpaper
+
+Each MP4 is a silent 40-second loop at 30 fps. The scene was rendered separately for each aspect ratio to keep the stars round and the horizon in view.
 
 | Download MP4 | Native resolution | Format |
 | --- | --- | --- |
@@ -12,15 +14,25 @@ A blue-white star above a curved horizon of 28,000 drifting lights. Each edition
 | [Ultrawide](https://github.com/bitvive/AstraHorizonWallpaper/releases/download/v1.0.0/Astra-Horizon-Ultrawide.mp4) | 3440 × 1440 | HEVC Main 10 |
 | [MacBook Pro 16″](https://github.com/bitvive/AstraHorizonWallpaper/releases/download/v1.0.0/Astra-Horizon-MacBook-16.mp4) | 3456 × 2234 | HEVC Main 10 |
 
-## Set your wallpaper
+## How to set a video wallpaper
 
-**macOS** — In WallpaperMachine, choose **Library → Import → Choose wallpapers**. Select the MP4, choose your target display and apply the wallpaper. You can assign a different edition to each display.
+### macOS with WallpaperMachine
 
-**Windows** — In Wallpaper Engine, use **Open Wallpaper → Open offline wallpaper** and select the MP4. The Ultrawide and MacBook editions require HEVC decoding. Use the 4K edition if your system only supports H.264.
+In WallpaperMachine, choose **Library → Import → Choose wallpapers**. Select the MP4, choose your target display and apply the wallpaper. You can assign a different edition to each display.
+
+### Windows with Wallpaper Engine
+
+In Wallpaper Engine, use **Open Wallpaper → Open offline wallpaper** and select the MP4. The Ultrawide and MacBook editions require HEVC decoding. Use the 4K edition if your system only supports H.264.
+
+## Wallpaper Engine Workshop files
 
 For normal playback, download just one MP4. The optional [Workshop ZIP](https://github.com/bitvive/AstraHorizonWallpaper/releases/download/v1.0.0/Astra-Horizon-Workshop.zip) includes the 4K and Ultrawide videos, animated previews, stills, English and German descriptions and a German setup guide.
 
-[SHA-256 checksums](https://github.com/bitvive/AstraHorizonWallpaper/releases/download/v1.0.0/SHA256SUMS.txt)
+[All releases](https://github.com/bitvive/AstraHorizonWallpaper/releases) · [SHA-256 checksums](https://github.com/bitvive/AstraHorizonWallpaper/releases/download/v1.0.0/SHA256SUMS.txt)
+
+## Deutsch – Animierter Sternenhimmel als Desktop-Hintergrund
+
+Lade oben die passende MP4 für deinen Bildschirm herunter. Auf dem Mac importierst du sie in WallpaperMachine über **Library → Import → Choose wallpapers**. Unter Windows öffnest du das Video in Wallpaper Engine als lokales Wallpaper. Für die Wiedergabe reicht eine MP4.
 
 ## Credits
 
