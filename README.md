@@ -16,12 +16,7 @@ Each MP4 is a silent 40-second loop at 30 fps. The scene was rendered separately
 | [Ultrawide](https://github.com/bitvive/AstraHorizonWallpaper/releases/download/v1.0.0/Astra-Horizon-Ultrawide.mp4) | 3440 × 1440 | HEVC Main 10 |
 | [MacBook Pro 16″](https://github.com/bitvive/AstraHorizonWallpaper/releases/download/v1.0.0/Astra-Horizon-MacBook-16.mp4) | 3456 × 2234 | HEVC Main 10 |
 
-<details>
-<summary>View the ultrawide wallpaper without desktop elements</summary>
-
-![A blue-white star above a curved field of blue and gold stars in the ultrawide edition of Astra Horizon](preview.jpg)
-
-</details>
+[View the ultrawide preview without desktop elements](preview.jpg)
 
 ## How to set a video wallpaper
 
