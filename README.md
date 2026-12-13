@@ -2,7 +2,9 @@
 
 Astra Horizon is a free animated space wallpaper for macOS and Windows. A blue-white star hangs above a curved horizon of 28,000 drifting lights. Choose a 4K, ultrawide or 16-inch MacBook Pro video for your display.
 
-![A blue-white star above a curved field of blue and gold stars in the ultrawide edition of Astra Horizon](preview.jpg)
+![Animated preview of Astra Horizon on a simulated MacBook Pro desktop with a Dock, calendar and weather widgets](macbook.webp)
+
+*Simulated macOS desktop. The Dock, menu bar and example widgets appear only in this preview. The MP4 downloads contain just the animated starfield.*
 
 ## Download the live wallpaper
 
@@ -13,6 +15,13 @@ Each MP4 is a silent 40-second loop at 30 fps. The scene was rendered separately
 | [4K UHD](https://github.com/bitvive/AstraHorizonWallpaper/releases/download/v1.0.0/Astra-Horizon-4K.mp4) | 3840 × 2160 | H.264 |
 | [Ultrawide](https://github.com/bitvive/AstraHorizonWallpaper/releases/download/v1.0.0/Astra-Horizon-Ultrawide.mp4) | 3440 × 1440 | HEVC Main 10 |
 | [MacBook Pro 16″](https://github.com/bitvive/AstraHorizonWallpaper/releases/download/v1.0.0/Astra-Horizon-MacBook-16.mp4) | 3456 × 2234 | HEVC Main 10 |
+
+<details>
+<summary>View the ultrawide wallpaper without desktop elements</summary>
+
+![A blue-white star above a curved field of blue and gold stars in the ultrawide edition of Astra Horizon](preview.jpg)
+
+</details>
 
 ## How to set a video wallpaper
 
