@@ -4,13 +4,13 @@
 
 A blue-white star above a curved horizon of 28,000 drifting lights. Each edition is rendered separately for its screen shape. All three are silent 40-second loops at 30 fps, with no text or mouse tracking.
 
-[Download the wallpapers](https://github.com/bitvive/AstraHorizonWallpaper/releases)
+[All releases](https://github.com/bitvive/AstraHorizonWallpaper/releases)
 
-| Edition | Native resolution | Format |
+| Download MP4 | Native resolution | Format |
 | --- | --- | --- |
-| 4K UHD | 3840 × 2160 | H.264 |
-| Ultrawide | 3440 × 1440 | HEVC Main 10 |
-| MacBook Pro 16″ | 3456 × 2234 | HEVC Main 10 |
+| [4K UHD](https://github.com/bitvive/AstraHorizonWallpaper/releases/download/v1.0.0/Astra-Horizon-4K.mp4) | 3840 × 2160 | H.264 |
+| [Ultrawide](https://github.com/bitvive/AstraHorizonWallpaper/releases/download/v1.0.0/Astra-Horizon-Ultrawide.mp4) | 3440 × 1440 | HEVC Main 10 |
+| [MacBook Pro 16″](https://github.com/bitvive/AstraHorizonWallpaper/releases/download/v1.0.0/Astra-Horizon-MacBook-16.mp4) | 3456 × 2234 | HEVC Main 10 |
 
 ## Set your wallpaper
 
@@ -18,7 +18,9 @@ A blue-white star above a curved horizon of 28,000 drifting lights. Each edition
 
 **Windows** — In Wallpaper Engine, use **Open Wallpaper → Open offline wallpaper** and select the MP4. The Ultrawide and MacBook editions require HEVC decoding. Use the 4K edition if your system only supports H.264.
 
-For normal playback, download just one MP4. The optional Workshop ZIP includes the 4K and Ultrawide videos, animated previews, stills, English and German descriptions and a German setup guide.
+For normal playback, download just one MP4. The optional [Workshop ZIP](https://github.com/bitvive/AstraHorizonWallpaper/releases/download/v1.0.0/Astra-Horizon-Workshop.zip) includes the 4K and Ultrawide videos, animated previews, stills, English and German descriptions and a German setup guide.
+
+[SHA-256 checksums](https://github.com/bitvive/AstraHorizonWallpaper/releases/download/v1.0.0/SHA256SUMS.txt)
 
 ## Credits
 
