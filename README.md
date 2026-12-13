@@ -1,5 +1,7 @@
 # Astra Horizon
 
+![Astra Horizon in ultrawide](preview.jpg)
+
 A blue-white star above a curved horizon of 28,000 drifting lights. Each edition is rendered separately for its screen shape. All three are silent 40-second loops at 30 fps, with no text or mouse tracking.
 
 [Download the wallpapers](https://github.com/bitvive/AstraHorizonWallpaper/releases)
