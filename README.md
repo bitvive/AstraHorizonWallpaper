@@ -1,10 +1,38 @@
-# Astra Horizon — 4K & Ultrawide Live Wallpaper
+<p align="center">
+  <img src="assets/horizon.svg" width="216" alt="">
+</p>
 
-Astra Horizon is a free animated space wallpaper for macOS and Windows. A blue-white star hangs above a curved horizon of 28,000 drifting lights. Choose a 4K, ultrawide or 16-inch MacBook Pro video for your display.
+<h1 align="center">Astra Horizon</h1>
 
-![Animated preview of Astra Horizon on a simulated MacBook Pro desktop with a Dock, calendar and weather widgets](macbook.webp)
+<p align="center">
+  A single star shines above 28,000 drifting lights.<br>
+  Free live wallpaper for macOS and Windows in 4K, ultrawide and MacBook Pro formats.
+</p>
 
-*Simulated macOS desktop. The Dock, menu bar and example widgets appear only in this preview. The MP4 downloads contain just the animated starfield.*
+<p align="center">
+  <a href="#download-the-live-wallpaper"><strong>Download</strong></a> ·
+  <a href="#how-to-set-a-video-wallpaper">Setup</a> ·
+  <a href="preview.jpg">Ultrawide preview</a> ·
+  <a href="#wallpaper-engine-workshop-files">Workshop</a> ·
+  <a href="#deutsch">Deutsch</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/bitvive/AstraHorizonWallpaper/releases/latest"><img src="https://img.shields.io/github/v/release/bitvive/AstraHorizonWallpaper" alt="Latest release"></a>
+  <a href="https://github.com/bitvive/AstraHorizonWallpaper/releases"><img src="https://img.shields.io/github/downloads/bitvive/AstraHorizonWallpaper/total" alt="Total release downloads"></a>
+  <img src="https://img.shields.io/badge/loop-40_s-3976bd" alt="40-second loop">
+  <img src="https://img.shields.io/badge/video-30_fps-3976bd" alt="30 fps">
+</p>
+
+<p align="center">
+  <a href="https://ko-fi.com/bitvive"><img src="assets/coffee.svg" width="244" alt="Buy me a coffee on Ko-fi"></a>
+</p>
+
+<p align="center">
+  <img src="macbook.webp" width="720" alt="Animated preview of Astra Horizon on a simulated MacBook desktop">
+  <br>
+  <em>The Dock, menu bar and widgets appear only in this preview.</em>
+</p>
 
 ## Download the live wallpaper
 
@@ -15,8 +43,6 @@ Each MP4 is a silent 40-second loop at 30 fps. The scene was rendered separately
 | [4K UHD](https://github.com/bitvive/AstraHorizonWallpaper/releases/download/v1.0.0/Astra-Horizon-4K.mp4) | 3840 × 2160 | H.264 |
 | [Ultrawide](https://github.com/bitvive/AstraHorizonWallpaper/releases/download/v1.0.0/Astra-Horizon-Ultrawide.mp4) | 3440 × 1440 | HEVC Main 10 |
 | [MacBook Pro 16″](https://github.com/bitvive/AstraHorizonWallpaper/releases/download/v1.0.0/Astra-Horizon-MacBook-16.mp4) | 3456 × 2234 | HEVC Main 10 |
-
-[View the ultrawide preview without desktop elements](preview.jpg)
 
 ## How to set a video wallpaper
 
@@ -34,7 +60,7 @@ For normal playback, download just one MP4. The optional [Workshop ZIP](https://
 
 [All releases](https://github.com/bitvive/AstraHorizonWallpaper/releases) · [SHA-256 checksums](https://github.com/bitvive/AstraHorizonWallpaper/releases/download/v1.0.0/SHA256SUMS.txt)
 
-## Deutsch – Animierter Sternenhimmel als Desktop-Hintergrund
+## Deutsch
 
 Lade oben die passende MP4 für deinen Bildschirm herunter. Auf dem Mac importierst du sie in WallpaperMachine über **Library → Import → Choose wallpapers**. Unter Windows öffnest du das Video in Wallpaper Engine als lokales Wallpaper. Für die Wiedergabe reicht eine MP4.
 
